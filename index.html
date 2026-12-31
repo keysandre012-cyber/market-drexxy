@@ -3,48 +3,90 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MARKET DREXXY</title>
+<title>Drexxy Store</title>
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#0f0f0f;color:white;text-align:center}
-header{padding:40px 20px;background:#1a1a1a}
-h1{margin:0;font-size:38px;color:#00ff88}
-p{color:#ccc}
-.produk{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:24px}
-.card{background:#1c1c1c;border:1px solid #333;border-radius:16px;padding:20px;width:160px}
-.harga{color:#00ff88;font-weight:bold;font-size:18px}
-button{background:#00ff88;color:black;border:none;padding:10px 18px;border-radius:10px;font-weight:bold;cursor:pointer}
-footer{padding:24px;color:#777}
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#0d0618;color:#fff;padding:16px 16px 90px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:24px;font-weight:900}
+.logo span{color:#a855f7}
+.login{background:#7c3aed;color:#fff;padding:10px 18px;border-radius:12px;font-weight:bold;text-decoration:none}
+.search{background:#1b1030;border:1px solid #3b2166;color:#9b8ab8;padding:14px;border-radius:14px;margin:18px 0}
+.banner{background:linear-gradient(135deg,#3b0764,#7c3aed,#111827);border:1px solid #a855f7;border-radius:20px;padding:28px 20px;text-align:center}
+.banner h1{margin:0;font-size:38px}
+.banner h1 span{color:#c084fc}
+.banner p{color:#ddd}
+.badge{display:inline-block;background:#22c55e;color:#000;font-weight:bold;padding:6px 12px;border-radius:20px;font-size:13px}
+h2{margin:28px 0 14px}
+.kat{display:flex;gap:10px;overflow-x:auto}
+.kat div{background:#1b1030;border:1px solid #3b2166;padding:12px 18px;border-radius:14px;white-space:nowrap}
+.kat .aktif{background:#7c3aed}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#170b2b;border:1px solid #3b2166;border-radius:18px;padding:14px}
+.thumb{background:linear-gradient(135deg,#581c87,#111827);border-radius:14px;height:110px;display:flex;align-items:center;justify-content:center;font-size:42px}
+.card h3{font-size:16px;min-height:40px}
+.harga{color:#c084fc;font-size:22px;font-weight:900}
+.coret{color:#888;text-decoration:line-through;font-size:14px}
+.stok{color:#22c55e;font-size:13px;margin:8px 0}
+.beli{display:block;text-align:center;background:#7c3aed;color:#fff;text-decoration:none;font-weight:900;padding:13px;border-radius:12px}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pay div{background:#fff;color:#111;text-align:center;font-weight:900;padding:18px;border-radius:14px}
+.nav{position:fixed;left:0;right:0;bottom:0;background:#150826;border-top:1px solid #3b2166;display:flex;justify-content:space-around;padding:14px;font-size:13px;text-align:center}
 </style>
 </head>
 <body>
-<header>
-<h1>MARKET DREXXY</h1>
-<p>Store terpercaya, proses cepat, harga bersahabat lek 🔥</p>
-</header>
 
-<div class="produk">
+<div class="top">
+<div class="logo">DREXXY <span>STORE</span></div>
+<a class="login" href="https://wa.me/62895404551148">Login</a>
+</div>
+
+<div class="search">🔍 Cari produk...</div>
+
+<div class="banner">
+<div class="badge">⚡ PROSES OTOMATIS 24 JAM</div>
+<h1>DREXXY <span>STORE</span></h1>
+<p>RESS Murah • Proses Cepat • Aman Terpercaya</p>
+</div>
+
+<h2>Kategori</h2>
+<div class="kat">
+<div class="aktif">🔥 Semua</div><div>📁 RESS</div><div>👑 VIP</div><div>⭐ Promo</div>
+</div>
+
+<h2>Produk Terlaris 🔥</h2>
+<div class="grid">
+
 <div class="card">
-<h3>Produk 1</h3>
-<p>Deskripsi produk di sini</p>
-<p class="harga">Rp10.000</p>
-<button>Beli Sekarang</button>
+<div class="thumb">📁</div>
+<h3>RESS 1 FILE ISI 100</h3>
+<div class="coret">Rp10.000</div>
+<div class="harga">Rp3.600</div>
+<div class="stok">● Stok Tersedia</div>
+<a class="beli" href="https://wa.me/62895404551148?text=Halo%20bang%2C%20mau%20beli%20RESS%201%20FILE%20ISI%20100%20Rp3.600">BELI SEKARANG</a>
 </div>
 
 <div class="card">
-<h3>Produk 2</h3>
-<p>Deskripsi produk di sini</p>
-<p class="harga">Rp25.000</p>
-<button>Beli Sekarang</button>
+<div class="thumb">👑</div>
+<h3>RESS 1 FILE ISI 200</h3>
+<div class="coret">Rp15.000</div>
+<div class="harga">Rp6.500</div>
+<div class="stok">● Stok Tersedia</div>
+<a class="beli" href="https://wa.me/62895404551148?text=Halo%20bang%2C%20mau%20beli%20RESS%201%20FILE%20ISI%20200%20Rp6.500">BELI SEKARANG</a>
 </div>
 
-<div class="card">
-<h3>Produk 3</h3>
-<p>Deskripsi produk di sini</p>
-<p class="harga">Rp50.000</p>
-<button>Beli Sekarang</button>
-</div>
 </div>
 
-<footer>© 2026 MARKET DREXXY</footer>
+<h2>Metode Pembayaran</h2>
+<div class="pay">
+<div>QRIS</div><div>DANA</div><div>OVO</div><div>GoPay</div>
+</div>
+
+<p style="text-align:center;color:#888;margin-top:30px">© Drexxy Store</p>
+
+<div class="nav">
+<div>🏠<br>Home</div><div>🛒<br>Produk</div><div>🧾<br>Transaksi</div><div>👤<br>Akun</div>
+</div>
+
 </body>
 </html>
